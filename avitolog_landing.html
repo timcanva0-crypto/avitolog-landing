@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профессия Авитолог - Мини-курс</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .header .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .main-content {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .benefit {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: #f8f9ff;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .benefit h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            background: #667eea;
+            color: white;
+            border-radius: 10px;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .cta-section {
+            background: #2c3e50;
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .cta-button {
+            background: #e74c3c;
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+
+        .price {
+            font-size: 2rem;
+            color: #e74c3c;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .about-author {
+            background: #ecf0f1;
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .author-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .author-photo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: #bdc3c7;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .main-content {
+                padding: 20px;
+            }
+            
+            .author-info {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Профессия Авитолог</h1>
+            <div class="subtitle">Мини-курс для женщин, которые хотят работать удаленно</div>
+        </div>
+
+        <div class="main-content">
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">100-120к</div>
+                    <div>Доход за 6 месяцев</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3 часа</div>
+                    <div>Работы в день</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">53 млн</div>
+                    <div>Пользователей Авито</div>
+                </div>
+            </div>
+
+            <div class="benefit">
+                <h3>Низкий порог входа</h3>
+                <p>В отличие от маркетплейсов, на Авито можно начать с минимальными вложениями. Не нужно регистрировать ИП или покупать дорогие инструменты.</p>
+            </div>
+
+            <div class="benefit">
+                <h3>Стабильный спрос на авитологов</h3>
+                <p>Сейчас период, как когда-то с SMM-менеджерами — всем нужны авитологи. Многие предприниматели понимают потенциал Авито, но не хотят тратить время на изучение.</p>
+            </div>
+
+            <div class="benefit">
+                <h3>Доход не зависит от стажа</h3>
+                <p>Авито постоянно меняется. Новичок с актуальными знаниями может зарабатывать столько же, сколько специалист с 5-летним опытом.</p>
+            </div>
+
+            <div class="benefit">
+                <h3>Можно начать с отдельных услуг</h3>
+                <p>Даже после мини-курса можно предлагать аудит аккаунтов, консультации, написание текстов. Не обязательно сразу брать полное ведение.</p>
+            </div>
+        </div>
+
+        <div class="about-author">
+            <div class="author-info">
+                <div class="author-photo">М</div>
+                <div>
+                    <h3>Марина</h3>
+                    <p><strong>Практикующий авитолог</strong></p>
+                    <p>Заработок: 120к за 3 часа в день</p>
+                </div>
+            </div>
+            <p>Работаю авитологом несколько лет. Прошла путь от новичка до эксперта. Помогаю женщинам освоить удаленную профессию без завышенных обещаний и инфоцыганства.</p>
+        </div>
+
+        <div class="cta-section">
+            <h2>Мини-курс "Профессия Авитолог"</h2>
+            <p>Честный рассказ о профессии, реальные цифры заработка, пошаговый план входа</p>
+            <div class="price">1990 ₽</div>
+            <a href="#" class="cta-button">Получить доступ</a>
+            <p style="margin-top: 15px; opacity: 0.8;">Без воды и пафосных обещаний</p>
+        </div>
+    </div>
+</body>
+</html>
